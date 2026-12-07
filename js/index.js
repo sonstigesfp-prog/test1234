@@ -9,7 +9,7 @@ canvas.height = 576 * dpr
 const MAP_SCALE = dpr + 3
 const VIEWPOINT_WIDTH = canvas.width / MAP_SCALE
 const VIEWPOINT_WIDTH_CENTER_X = VIEWPOINT_WIDTH
-console.log(VIEWPOINT_WIDTH_CENTER_X)
+
 const layersData = {
    l_background: l_background,
    l_haus: l_haus,
@@ -182,6 +182,7 @@ function animate(backgroundCanvas) {
   c.drawImage(backgroundCanvas, 0, 0, mapWidthPx, mapHeightPx)
   drawAnimatedTiles(c, currentTime)
   player.draw(c)
+  console.log(player_x)
   c.restore()
 
   requestAnimationFrame(() => animate(backgroundCanvas))
