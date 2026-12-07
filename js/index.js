@@ -173,7 +173,7 @@ function animate(backgroundCanvas) {
 
   // Render scene
   c.save()
-  c.scale(dpr, dpr)
+  c.scale(dpr + 3, dpr + 3 )
   c.clearRect(0, 0, canvas.width, canvas.height)
   c.drawImage(backgroundCanvas, 0, 0, mapWidthPx, mapHeightPx)
   drawAnimatedTiles(c, currentTime)
