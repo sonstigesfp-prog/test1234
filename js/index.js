@@ -6,6 +6,8 @@ const dpr = window.devicePixelRatio || 1
 canvas.width = 1024 * dpr
 canvas.height = 576 * dpr
 
+const MAP_SCALE = dpr + 3
+
 const layersData = {
    l_background: l_background,
    l_haus: l_haus,
@@ -173,7 +175,7 @@ function animate(backgroundCanvas) {
 
   // Render scene
   c.save()
-  c.scale(dpr + 3, dpr + 3 )
+  c.scale(MAP_SCALE, MAP_SCALE)
   c.clearRect(0, 0, canvas.width, canvas.height)
   c.drawImage(backgroundCanvas, 0, 0, mapWidthPx, mapHeightPx)
   drawAnimatedTiles(c, currentTime)
